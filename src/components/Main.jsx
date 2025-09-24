@@ -2,13 +2,10 @@ import React, { useEffect, useRef } from "react"
 import Recipe from "./Recipe"
 import IngredientsList from "./IngredientsList"
 import { getRecipeFromMistral } from "../../ai"
-const defaultIngredients = ["Eggs", "Spring onions", "Bell peppers", "Peppers", "Vegetable oil" ]
 
 export default function Main() {
    
-    const [ingredients, setIngredients] = React.useState(
-        defaultIngredients
-    )
+    const [ingredients, setIngredients] = React.useState([])
     const [recipeData, setRecipeData] = React.useState("")
     const recipeSection = useRef(null)
     console.log(recipeSection)
@@ -65,4 +62,5 @@ export default function Main() {
             
         </main>
     )
+
 }
